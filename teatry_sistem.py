@@ -141,4 +141,6 @@ while is_run == True:
         process_state_my_ticket()
     elif global_current_state == STATE_EXIT:
         process_state_exit()
-        is_run = False      
+        is_run = False  
+
+        #dkkdkodk    
